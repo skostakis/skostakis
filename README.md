@@ -27,7 +27,7 @@ Aristotle University of Thessaloniki | 2019 – 2024
 **CERN openlab Summer Student** | Summer 2026  
 *European Organization for Nuclear Research*
 
-Development of a Machine Learning Optimization Pipeline targeting the L0-Global ATLAS Trigger System.
+Development of a Machine Learning Optimization Pipeline targeting the L0-Global ATLAS Trigger System
 
 
 ## Technical Skills
@@ -36,7 +36,7 @@ Development of a Machine Learning Optimization Pipeline targeting the L0-Global 
 Python, C, C++, MATLAB
 
 **Scientific Computing**  
-PYTHIA, ROOT, hls4mL 
+PYTHIA, ROOT, hls4ml
 
 **Machine Learning**  
 TensorFlow, Keras, Optuna, HGQ2, PyTorch, MLflow, scikit-learn
