@@ -20,7 +20,7 @@
 Aristotle University of Thessaloniki | 2024 – Present
 
 **BSc in Physics**  
-Aristotle University of Thessaloniki | 20XX – 2024
+Aristotle University of Thessaloniki | 2019 – 2024
 
 ## Research Experience
 
