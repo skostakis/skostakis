@@ -2,7 +2,7 @@
 
 # Stylianos Kostakis
 
-*Particle Physics · Machine Learning · Scientific Computing*
+*Experimental Particle Physics · Machine Learning · Scientific Computing*
 
 </div>
 
@@ -10,9 +10,10 @@
 
 ## Research Interests
 
-- Machine Learning in High Energy Physics
+- Experimental Particle Physics
 - Data Acquisition and Real Time Trigger Systems
-- Monte Carlo Simulations and Fast Detector Simulations
+- Monte Carlo Simulations
+- Online Tracking
 
 ## Education
 
@@ -33,7 +34,7 @@ Development of a Machine Learning Optimization Pipeline targeting the L0-Global 
 ## Technical Skills
 
 **Programming Languages**  
-Python, C, C++, MATLAB
+Python, C, C++, Bash
 
 **Scientific Computing**  
 PYTHIA, ROOT, hls4ml
