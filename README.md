@@ -1,6 +1,6 @@
 <div align="center">
 
-# Stylianos Kostakis
+# Stylianos (Stelios) Kostakis
 
 *Experimental Particle Physics · Machine Learning · Scientific Computing*
 
